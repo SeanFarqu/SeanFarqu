@@ -4,7 +4,7 @@ I build hockey tools and statistical models.
 
 **Now:** [ShotPal](https://linepal.app), an NHL site I build and run on my own. It reads every game's official shift charts to show the lines teams actually played, tracks every club's salary cap, projects prospects and runs a few daily hockey games. Next.js, FastAPI and Postgres. The code is private.
 
-**Background:** MSc at Western University (Statistical and Actuarial Sciences, 2021), with an internship at Statistics Canada. My research used count models to predict which NHL draft picks would make it. In 2026 I rebuilt it from the NHL's own data as the Expected Success Model, which separates future NHL players from the rest better than the order teams drafted them in.
+**Background:** MSc at Western University (Statistical and Actuarial Sciences, 2021). My research used count models to predict which NHL draft picks would make it. In 2026 I rebuilt it from the NHL's own data as the Expected Success Model, which separates future NHL players from the rest better than the order teams drafted them in.
 
 ## Projects here
 
